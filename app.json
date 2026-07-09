@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Ordens de Serviço",
+    "slug": "ordens-servico-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1e293b"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1e293b"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
